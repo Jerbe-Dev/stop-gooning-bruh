@@ -1,6 +1,6 @@
 {
   "public": true,
-  "currentStreakDays": 6,
+  "currentStreakDays": 7,
   "startDate": "2026-11-22",
   "milestones": [
     {
@@ -10,6 +10,10 @@
     {
       "days": 3,
       "name": "Finding footing"
+    },
+    {
+      "days": 7,
+      "name": "Steady"
     }
   ],
   "totalRelapses": 19,
@@ -216,5 +220,5 @@
       "t": 1795618360253
     }
   },
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }
