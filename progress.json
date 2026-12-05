@@ -1,6 +1,6 @@
 {
   "public": true,
-  "currentStreakDays": 13,
+  "currentStreakDays": 14,
   "startDate": "2026-11-22",
   "milestones": [
     {
@@ -14,6 +14,10 @@
     {
       "days": 7,
       "name": "Steady"
+    },
+    {
+      "days": 14,
+      "name": "Two weeks in"
     }
   ],
   "totalRelapses": 19,
@@ -220,5 +224,5 @@
       "t": 1795618360253
     }
   },
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-06"
 }
