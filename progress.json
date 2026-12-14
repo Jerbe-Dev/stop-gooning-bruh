@@ -1,6 +1,6 @@
 {
   "public": true,
-  "currentStreakDays": 21,
+  "currentStreakDays": 22,
   "startDate": "2026-11-22",
   "milestones": [
     {
@@ -224,5 +224,5 @@
       "t": 1795618360253
     }
   },
-  "updatedAt": "2026-12-13"
+  "updatedAt": "2026-12-14"
 }
